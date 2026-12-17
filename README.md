@@ -17,4 +17,4 @@ I build DevOps tools for offline and self-hosted environments, with a focus on a
 
 ## Side Project
 
-- **[web-games](https://github.com/llkkk/web-games)** — A small collection of browser games built with React.
+- **[web-games](https://github.com/llkkk/web-games)** — A small collection of browser games built with React. [Play online](https://web-games-c0n.pages.dev/).

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 116" width="280" height="116" role="img" aria-label="Play Sonar Maze">
+<title>Play Sonar Maze</title>
+<defs><radialGradient id="bg" cx=".5" cy="0" r=".93"><stop stop-color="#55449c"/><stop offset="1" stop-color="#0d173d"/></radialGradient></defs>
+<rect width="280" height="116" rx="12" fill="url(#bg)"/>
+<path d="M16 12H27M16 12V23M253 12h11v11" fill="none" stroke="#c1abff" stroke-width="2"/>
+<path d="M56 27v10m-5-5h10m151 19v12m-6-6h12M237 28h3v3h-3ZM24 66h3v3h-3Z" stroke="#c1abff" stroke-width="2"/>
+<g fill="none" stroke="#c5bdff" transform="translate(140 40)"><circle r="37" opacity=".4"/><circle r="28" opacity=".65"/><path d="M-114 10h31v-35h24v25h-10v23h-34M111-9H87v32H61V5h14v-26h30" stroke-width="3" opacity=".43"/>
+<g stroke="#090d2c" stroke-width="4" stroke-linejoin="round" fill="#8875ee">
+<path d="M-14-9Q-46-31-64-11Q-50-10-49 4Q-35-1-32 14Q-23 11-15 19L0 10 15 19Q23 11 32 14Q35-1 49 4Q50-10 64-11Q46-31 14-9Z"/>
+<path d="M-20-19-8-11Q0-13 8-11L20-19 17-3Q25 21 0 21T-17-3Z" fill="#c0abff"/>
+<path d="M-8 0V4M8 0V4" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M-4 9h8L1 13Z" fill="#fff" stroke="none"/></g>
+<text x="140" y="101" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">Sonar Maze</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 116" width="280" height="116" role="img" aria-label="Play Kitchen Defense">
+<title>Play Kitchen Defense</title>
+<defs><radialGradient id="bg" cx=".5" cy="0" r=".93"><stop stop-color="#a64250"/><stop offset="1" stop-color="#281636"/></radialGradient></defs>
+<rect width="280" height="116" rx="12" fill="url(#bg)"/>
+<path d="M16 12H27M16 12V23M253 12h11v11" fill="none" stroke="#ffb975" stroke-width="2"/>
+<path d="M56 27v10m-5-5h10m151 19v12m-6-6h12M237 28h3v3h-3ZM24 66h3v3h-3Z" stroke="#ffb975" stroke-width="2"/>
+<g transform="translate(140 39) rotate(-18)" stroke="#260f2b" stroke-width="4" stroke-linejoin="round">
+<path d="M-48 8Q-28 23-11-5Q8-32 24-15C51 15-5 51-48 8Z" fill="#ff5b4a"/>
+<path d="M-20 23Q7 21 17-1" stroke="#ffad57" fill="none"/>
+<path d="M3-20Q17-30 26-20Q36-37 51-24L47-17Q36-23 33-14Q42-4 31 6L22-5 17 0 13-10 2-8 7-14Z" fill="#77df80"/>
+<path d="M-32 1Q-26-6-33-13M-48-6Q-43-13-48-18" stroke-linecap="round" fill="none" stroke="#ffcb90"/></g>
+<text x="140" y="101" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">Kitchen Defense</text>
+</svg>
